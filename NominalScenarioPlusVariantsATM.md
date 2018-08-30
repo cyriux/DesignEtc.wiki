@@ -1,15 +1,17 @@
-BDD nominal scenario  
+## Sample nominal scenario for an ATM  
 
-**Given** that the ATM is up
-And that the ATM has enough cash notes
-And that the customer had enough money on their account
-And isn’t forbidden to withdraw 
-And that they did not oppose their credit card
-And that they did not reach the withdrawal limit
-And that the authorization back end is reachable
-**When** the customer requests 60€ 
-And dials the pin correctly on first attempt
-**Then** the ATM outputs three 20€ notes.
+`**Given** that the ATM is up`
+`And that the ATM has enough cash notes`
+`And that the customer had enough money on their account`
+`And isn’t forbidden to withdraw `
+`And that they did not oppose their credit card`
+`And that they did not reach the withdrawal limit`
+`And that the authorization back end is reachable`
+`**When** the customer requests 60€ `
+`And dials the pin correctly on first attempt`
+`**Then** the ATM outputs three 20€ notes.`
+
+## Variants
 
 Then we can add variants for each **Given / When** line:
 
