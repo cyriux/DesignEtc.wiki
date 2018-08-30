@@ -23,3 +23,15 @@ Now we can investigate each fragment further:
 - **Me as the payer**: often the "myself" side is implicit, but it doesn't have to be. In finance it often happens that over time the need arises to pay on behalf of somebody else, which needs to be recorded. NOT TOTALLY STABLE  
 - "Payment refinements": Beyond the core payment, everything's possible, depending on the negotiation between people. As a consequence it should be considered UNSTABLE, unless regulatory constraints, inertia and traditions prevent innovation there.
 
+# Discussion
+
+Volatility of a business need can be predicted by asking ourselves "how likely this aspect of the business is going to change in some time horizon?"
+
+Some additional examples:
+
+- Adding more options of payment in the next 2 years: LIKELY
+- Switching to another provider for text messages notifications: POSSIBLE at the end of the current contract in 18 months
+- Moving the company to another country within 3 years: UNLIKELY
+- Pivoting from insurance to gambling: UNLIKELY 
+
+//Todo explore literature on startups pivoting (big impact), business development (medium impacts), product management (small impacts)
